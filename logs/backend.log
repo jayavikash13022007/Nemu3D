@@ -1,0 +1,229 @@
+INFO:     Started server process [23764]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8001 (Press CTRL+C to quit)
+INFO:     127.0.0.1:60246 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51287 - "POST /api/preview HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57003 - "POST /api/analyze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57656 - "POST /api/analyze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57656 - "POST /api/analyze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56288 - "GET /api/skeleton.glb HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:63286 - "POST /api/preview HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63286 - "POST /api/analyze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63286 - "GET /api/skeleton-inventory HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:63286 - "GET /api/skeleton-inventory HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:60547 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60549 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     Started server process [13876]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8001 (Press CTRL+C to quit)
+INFO:     127.0.0.1:63363 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50256 - "GET /api/skeleton-inventory HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50616 - "POST /api/preview HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65434 - "POST /api/analyze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65434 - "GET /api/skeleton.glb HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57062 - "POST /api/preview HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60018 - "POST /api/analyze HTTP/1.1" 200 OK
+INFO:     Started server process [4892]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8001 (Press CTRL+C to quit)
+INFO:     127.0.0.1:51336 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63280 - "GET /api/skeleton-inventory HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60231 - "GET /api/skeleton-inventory HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59412 - "GET /api/skeleton-inventory HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59787 - "POST /api/preview HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59787 - "POST /api/analyze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59787 - "GET /api/skeleton.glb HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51321 - "POST /api/preview HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51321 - "POST /api/analyze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55420 - "POST /api/analyze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53229 - "POST /api/preview HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53229 - "POST /api/analyze HTTP/1.1" 200 OK
+INFO:     Started server process [28572]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8001 (Press CTRL+C to quit)
+INFO:     127.0.0.1:61559 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53154 - "GET /api/skeleton-inventory HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50366 - "POST /api/preview HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50366 - "POST /api/analyze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50366 - "GET /api/skeleton.glb HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62280 - "POST /api/preview HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62280 - "POST /api/analyze HTTP/1.1" 200 OK
+INFO:     Started server process [20848]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8001 (Press CTRL+C to quit)
+INFO:     127.0.0.1:57994 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65146 - "GET /api/skeleton-inventory HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55502 - "POST /api/preview HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55502 - "POST /api/analyze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55502 - "GET /api/skeleton.glb HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49710 - "POST /api/preview HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49710 - "POST /api/analyze HTTP/1.1" 200 OK
+INFO:     Started server process [19944]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8001 (Press CTRL+C to quit)
+INFO:     127.0.0.1:64047 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55232 - "GET /api/skeleton-inventory HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54964 - "POST /api/preview HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64601 - "POST /api/analyze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64601 - "GET /api/skeleton.glb HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64185 - "POST /api/preview HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64185 - "POST /api/analyze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51740 - "POST /api/preview HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51740 - "POST /api/analyze HTTP/1.1" 200 OK
+INFO:     Started server process [26632]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8001 (Press CTRL+C to quit)
+INFO:     127.0.0.1:62855 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54982 - "POST /api/preview HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56842 - "POST /api/analyze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56842 - "GET /api/skeleton.glb HTTP/1.1" 200 OK
+INFO:     Started server process [27676]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8001 (Press CTRL+C to quit)
+INFO:     127.0.0.1:57355 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53793 - "POST /api/preview HTTP/1.1" 200 OK
+INFO:     Started server process [26476]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8001 (Press CTRL+C to quit)
+INFO:     127.0.0.1:61536 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62304 - "POST /api/preview HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61405 - "POST /api/analyze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61356 - "POST /api/preview HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61356 - "POST /api/analyze HTTP/1.1" 200 OK
+INFO:     Started server process [17232]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8001 (Press CTRL+C to quit)
+INFO:     127.0.0.1:61149 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59871 - "POST /api/preview HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51569 - "POST /api/analyze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50309 - "POST /api/preview HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50309 - "POST /api/analyze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58416 - "POST /api/preview HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58416 - "POST /api/analyze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54259 - "POST /api/preview HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52945 - "POST /api/preview HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52945 - "POST /api/analyze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58433 - "POST /api/preview HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58433 - "POST /api/analyze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59783 - "POST /api/preview HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58403 - "POST /api/analyze HTTP/1.1" 200 OK
+INFO:     Started server process [21048]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8001 (Press CTRL+C to quit)
+INFO:     127.0.0.1:49188 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54327 - "GET /api/skeleton-inventory HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51023 - "POST /api/preview HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60108 - "POST /api/analyze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60108 - "GET /api/skeleton.glb HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55009 - "POST /api/preview HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55009 - "POST /api/analyze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65227 - "POST /api/preview HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55718 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57359 - "POST /api/preview HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65082 - "POST /api/preview HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60217 - "POST /api/preview HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59998 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52819 - "POST /api/preview HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51270 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55165 - "POST /api/preview HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53894 - "GET /api/skeleton-inventory HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59579 - "POST /api/preview HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53355 - "POST /api/preview HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51605 - "POST /api/preview HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52936 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62631 - "POST /api/preview HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61926 - "POST /api/analyze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59851 - "POST /api/preview HTTP/1.1" 200 OK
+INFO:     Started server process [30072]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8001 (Press CTRL+C to quit)
+INFO:     127.0.0.1:57993 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58394 - "POST /api/preview HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61283 - "POST /api/analyze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61283 - "GET /api/skeleton.glb HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49946 - "POST /api/preview HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51643 - "POST /api/preview HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64957 - "POST /api/analyze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59927 - "POST /api/analyze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59927 - "POST /api/analyze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59927 - "POST /api/preview HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59927 - "POST /api/analyze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57613 - "POST /api/analyze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57613 - "POST /api/analyze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53344 - "POST /api/preview HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61324 - "POST /api/preview HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61728 - "POST /api/analyze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61728 - "POST /api/analyze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50631 - "POST /api/preview HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58865 - "POST /api/preview HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58865 - "POST /api/preview HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64025 - "POST /api/analyze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58437 - "POST /api/preview HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58168 - "POST /api/preview HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54452 - "POST /api/analyze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58916 - "POST /api/preview HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58916 - "POST /api/analyze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51871 - "POST /api/analyze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49194 - "POST /api/preview HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49194 - "POST /api/analyze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51599 - "POST /api/preview HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64667 - "POST /api/preview HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49982 - "POST /api/analyze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49982 - "POST /api/analyze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51210 - "POST /api/preview HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60571 - "POST /api/preview HTTP/1.1" 200 OK
+INFO:     Started server process [22376]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8001 (Press CTRL+C to quit)
+INFO:     127.0.0.1:49962 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63059 - "POST /api/preview HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50060 - "POST /api/preview HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60820 - "POST /api/analyze HTTP/1.1" 200 OK
+INFO:     Started server process [24548]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8001 (Press CTRL+C to quit)
+INFO:     127.0.0.1:58893 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57041 - "POST /api/preview HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56849 - "POST /api/analyze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54828 - "POST /api/preview HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55755 - "POST /api/preview HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55781 - "POST /api/preview HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51893 - "POST /api/preview HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53482 - "POST /api/preview HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56509 - "POST /api/preview HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54740 - "POST /api/preview HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51334 - "POST /api/preview HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62346 - "POST /api/analyze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55611 - "POST /api/analyze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55611 - "POST /api/analyze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55611 - "POST /api/analyze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55611 - "POST /api/analyze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59475 - "POST /api/preview HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56712 - "POST /api/analyze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51678 - "POST /api/preview HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55592 - "POST /api/analyze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63452 - "POST /api/preview HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63452 - "POST /api/analyze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53324 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56220 - "POST /api/preview HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51952 - "POST /api/analyze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54908 - "POST /api/preview HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54908 - "POST /api/analyze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53942 - "POST /api/preview HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50133 - "POST /api/analyze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56154 - "POST /api/preview HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53940 - "POST /api/analyze HTTP/1.1" 200 OK

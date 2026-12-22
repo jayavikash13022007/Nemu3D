@@ -1,0 +1,1738 @@
+{
+    "specie": 1,
+    "visibleIds": [
+        {
+            "id": "888",
+            "hasLabels": false,
+            "originalName": "Incus.l",
+            "side": 1
+        },
+        {
+            "id": "888",
+            "hasLabels": false,
+            "originalName": "Incus.r",
+            "side": 2
+        },
+        {
+            "id": "881",
+            "hasLabels": false,
+            "originalName": "Malleus.l",
+            "side": 1
+        },
+        {
+            "id": "881",
+            "hasLabels": false,
+            "originalName": "Malleus.r",
+            "side": 2
+        },
+        {
+            "id": "895",
+            "hasLabels": false,
+            "originalName": "Stapes.l",
+            "side": 1
+        },
+        {
+            "id": "895",
+            "hasLabels": false,
+            "originalName": "Stapes.r",
+            "side": 2
+        },
+        {
+            "id": "1502",
+            "hasLabels": false,
+            "originalName": "Fifth metatarsal bone.l",
+            "side": 1
+        },
+        {
+            "id": "1502",
+            "hasLabels": false,
+            "originalName": "Fifth metatarsal bone.r",
+            "side": 2
+        },
+        {
+            "id": "1500",
+            "hasLabels": false,
+            "originalName": "First metatarsal bone.l",
+            "side": 1
+        },
+        {
+            "id": "1500",
+            "hasLabels": false,
+            "originalName": "First metatarsal bone.r",
+            "side": 2
+        },
+        {
+            "id": "1496*4",
+            "hasLabels": false,
+            "originalName": "Fourth metatarsal bone.l",
+            "side": 1
+        },
+        {
+            "id": "1496*4",
+            "hasLabels": false,
+            "originalName": "Fourth metatarsal bone.r",
+            "side": 2
+        },
+        {
+            "id": "1496*2",
+            "hasLabels": false,
+            "originalName": "Second metatarsal bone.l",
+            "side": 1
+        },
+        {
+            "id": "1496*2",
+            "hasLabels": false,
+            "originalName": "Second metatarsal bone.r",
+            "side": 2
+        },
+        {
+            "id": "1496*3",
+            "hasLabels": false,
+            "originalName": "Third metatarsal bone.l",
+            "side": 1
+        },
+        {
+            "id": "1496*3",
+            "hasLabels": false,
+            "originalName": "Third metatarsal bone.r",
+            "side": 2
+        },
+        {
+            "id": "1512*5",
+            "hasLabels": false,
+            "originalName": "Distal phalanx of fifth finger of foot.l",
+            "side": 1
+        },
+        {
+            "id": "1512*5",
+            "hasLabels": false,
+            "originalName": "Distal phalanx of fifth finger of foot.r",
+            "side": 2
+        },
+        {
+            "id": "1512*1",
+            "hasLabels": false,
+            "originalName": "Distal phalanx of first finger of foot.l",
+            "side": 1
+        },
+        {
+            "id": "1512*1",
+            "hasLabels": false,
+            "originalName": "Distal phalanx of first finger of foot.r",
+            "side": 2
+        },
+        {
+            "id": "1512*4",
+            "hasLabels": false,
+            "originalName": "Distal phalanx of fourth finger of foot.l",
+            "side": 1
+        },
+        {
+            "id": "1512*4",
+            "hasLabels": false,
+            "originalName": "Distal phalanx of fourth finger of foot.r",
+            "side": 2
+        },
+        {
+            "id": "1512*2",
+            "hasLabels": false,
+            "originalName": "Distal phalanx of second finger of foot.l",
+            "side": 1
+        },
+        {
+            "id": "1512*2",
+            "hasLabels": false,
+            "originalName": "Distal phalanx of second finger of foot.r",
+            "side": 2
+        },
+        {
+            "id": "1512*3",
+            "hasLabels": false,
+            "originalName": "Distal phalanx of third finger of foot.l",
+            "side": 1
+        },
+        {
+            "id": "1512*3",
+            "hasLabels": false,
+            "originalName": "Distal phalanx of third finger of foot.r",
+            "side": 2
+        },
+        {
+            "id": "1511*5",
+            "hasLabels": false,
+            "originalName": "Middle phalanx of fifth finger of foot.l",
+            "side": 1
+        },
+        {
+            "id": "1511*5",
+            "hasLabels": false,
+            "originalName": "Middle phalanx of fifth finger of foot.r",
+            "side": 2
+        },
+        {
+            "id": "1511*4",
+            "hasLabels": false,
+            "originalName": "Middle phalanx of fourth finger of foot.l",
+            "side": 1
+        },
+        {
+            "id": "1511*4",
+            "hasLabels": false,
+            "originalName": "Middle phalanx of fourth finger of foot.r",
+            "side": 2
+        },
+        {
+            "id": "1511*2",
+            "hasLabels": false,
+            "originalName": "Middle phalanx of second finger of foot.l",
+            "side": 1
+        },
+        {
+            "id": "1511*2",
+            "hasLabels": false,
+            "originalName": "Middle phalanx of second finger of foot.r",
+            "side": 2
+        },
+        {
+            "id": "1511*3",
+            "hasLabels": false,
+            "originalName": "Middle phalanx of third finger of foot.l",
+            "side": 1
+        },
+        {
+            "id": "1511*3",
+            "hasLabels": false,
+            "originalName": "Middle phalanx of third finger of foot.r",
+            "side": 2
+        },
+        {
+            "id": "1510*5",
+            "hasLabels": false,
+            "originalName": "Proximal phalanx of fifth finger of foot.l",
+            "side": 1
+        },
+        {
+            "id": "1510*5",
+            "hasLabels": false,
+            "originalName": "Proximal phalanx of fifth finger of foot.r",
+            "side": 2
+        },
+        {
+            "id": "1510*1",
+            "hasLabels": false,
+            "originalName": "Proximal phalanx of first finger of foot.l",
+            "side": 1
+        },
+        {
+            "id": "1510*1",
+            "hasLabels": false,
+            "originalName": "Proximal phalanx of first finger of foot.r",
+            "side": 2
+        },
+        {
+            "id": "1510*4",
+            "hasLabels": false,
+            "originalName": "Proximal phalanx of fourth finger of foot.l",
+            "side": 1
+        },
+        {
+            "id": "1510*4",
+            "hasLabels": false,
+            "originalName": "Proximal phalanx of fourth finger of foot.r",
+            "side": 2
+        },
+        {
+            "id": "1510*2",
+            "hasLabels": false,
+            "originalName": "Proximal phalanx of second finger of foot.l",
+            "side": 1
+        },
+        {
+            "id": "1510*2",
+            "hasLabels": false,
+            "originalName": "Proximal phalanx of second finger of foot.r",
+            "side": 2
+        },
+        {
+            "id": "1510*3",
+            "hasLabels": false,
+            "originalName": "Proximal phalanx of third finger of foot.l",
+            "side": 1
+        },
+        {
+            "id": "1510*3",
+            "hasLabels": false,
+            "originalName": "Proximal phalanx of third finger of foot.r",
+            "side": 2
+        },
+        {
+            "id": "1514",
+            "hasLabels": false,
+            "originalName": "Sesamoid bones of foot.l",
+            "side": 1
+        },
+        {
+            "id": "1514",
+            "hasLabels": false,
+            "originalName": "Sesamoid bones of foot.r",
+            "side": 2
+        },
+        {
+            "id": "1468",
+            "hasLabels": false,
+            "originalName": "Calcaneus.l",
+            "side": 1
+        },
+        {
+            "id": "1468",
+            "hasLabels": false,
+            "originalName": "Calcaneus.r",
+            "side": 2
+        },
+        {
+            "id": "1489",
+            "hasLabels": false,
+            "originalName": "Cuboid bone.l",
+            "side": 1
+        },
+        {
+            "id": "1489",
+            "hasLabels": false,
+            "originalName": "Cuboid bone.r",
+            "side": 2
+        },
+        {
+            "id": "1487",
+            "hasLabels": false,
+            "originalName": "Intermediate cuneiform bone.l",
+            "side": 1
+        },
+        {
+            "id": "1487",
+            "hasLabels": false,
+            "originalName": "Intermediate cuneiform bone.r",
+            "side": 2
+        },
+        {
+            "id": "1488",
+            "hasLabels": false,
+            "originalName": "Lateral cuneiform bone.l",
+            "side": 1
+        },
+        {
+            "id": "1488",
+            "hasLabels": false,
+            "originalName": "Lateral cuneiform bone.r",
+            "side": 2
+        },
+        {
+            "id": "1486",
+            "hasLabels": false,
+            "originalName": "Medial cuneiform bone.l",
+            "side": 1
+        },
+        {
+            "id": "1486",
+            "hasLabels": false,
+            "originalName": "Medial cuneiform bone.r",
+            "side": 2
+        },
+        {
+            "id": "1484",
+            "hasLabels": false,
+            "originalName": "Navicular bone.l",
+            "side": 1
+        },
+        {
+            "id": "1484",
+            "hasLabels": false,
+            "originalName": "Navicular bone.r",
+            "side": 2
+        },
+        {
+            "id": "1448",
+            "hasLabels": false,
+            "originalName": "Talus.l",
+            "side": 1
+        },
+        {
+            "id": "1448",
+            "hasLabels": false,
+            "originalName": "Talus.r",
+            "side": 2
+        },
+        {
+            "id": "1360",
+            "hasLabels": false,
+            "originalName": "Femur.l",
+            "side": 1
+        },
+        {
+            "id": "1360",
+            "hasLabels": false,
+            "originalName": "Femur.r",
+            "side": 2
+        },
+        {
+            "id": "1427",
+            "hasLabels": false,
+            "originalName": "Fibula.l",
+            "side": 1
+        },
+        {
+            "id": "1427",
+            "hasLabels": false,
+            "originalName": "Fibula.r",
+            "side": 2
+        },
+        {
+            "id": "1390",
+            "hasLabels": false,
+            "originalName": "Patella.l",
+            "side": 1
+        },
+        {
+            "id": "1390",
+            "hasLabels": false,
+            "originalName": "Patella.r",
+            "side": 2
+        },
+        {
+            "id": "1397",
+            "hasLabels": false,
+            "originalName": "Tibia.l",
+            "side": 1
+        },
+        {
+            "id": "1397",
+            "hasLabels": false,
+            "originalName": "Tibia.r",
+            "side": 2
+        },
+        {
+            "id": "1307",
+            "hasLabels": false,
+            "originalName": "Hip bone.l",
+            "side": 1
+        },
+        {
+            "id": "1307",
+            "hasLabels": false,
+            "originalName": "Hip bone.r",
+            "side": 2
+        },
+        {
+            "id": "1258",
+            "hasLabels": false,
+            "originalName": "Capitate bone.l",
+            "side": 1
+        },
+        {
+            "id": "1258",
+            "hasLabels": false,
+            "originalName": "Capitate bone.r",
+            "side": 2
+        },
+        {
+            "id": "1279*5",
+            "hasLabels": false,
+            "originalName": "Distal phalanx of fifth finger of hand.l",
+            "side": 1
+        },
+        {
+            "id": "1279*5",
+            "hasLabels": false,
+            "originalName": "Distal phalanx of fifth finger of hand.r",
+            "side": 2
+        },
+        {
+            "id": "1279*1",
+            "hasLabels": false,
+            "originalName": "Distal phalanx of first finger of hand.l",
+            "side": 1
+        },
+        {
+            "id": "1279*1",
+            "hasLabels": false,
+            "originalName": "Distal phalanx of first finger of hand.r",
+            "side": 2
+        },
+        {
+            "id": "1279*4",
+            "hasLabels": false,
+            "originalName": "Distal phalanx of fourth finger of hand.l",
+            "side": 1
+        },
+        {
+            "id": "1279*4",
+            "hasLabels": false,
+            "originalName": "Distal phalanx of fourth finger of hand.r",
+            "side": 2
+        },
+        {
+            "id": "1279*2",
+            "hasLabels": false,
+            "originalName": "Distal phalanx of second finger of hand.l",
+            "side": 1
+        },
+        {
+            "id": "1279*2",
+            "hasLabels": false,
+            "originalName": "Distal phalanx of second finger of hand.r",
+            "side": 2
+        },
+        {
+            "id": "1279*3",
+            "hasLabels": false,
+            "originalName": "Distal phalanx of third finger of hand.l",
+            "side": 1
+        },
+        {
+            "id": "1279*3",
+            "hasLabels": false,
+            "originalName": "Distal phalanx of third finger of hand.r",
+            "side": 2
+        },
+        {
+            "id": "1265*5",
+            "hasLabels": false,
+            "originalName": "Fifth metacarpal bone.l",
+            "side": 1
+        },
+        {
+            "id": "1265*5",
+            "hasLabels": false,
+            "originalName": "Fifth metacarpal bone.r",
+            "side": 2
+        },
+        {
+            "id": "1265*1",
+            "hasLabels": false,
+            "originalName": "First metacarpal bone.l",
+            "side": 1
+        },
+        {
+            "id": "1265*1",
+            "hasLabels": false,
+            "originalName": "First metacarpal bone.r",
+            "side": 2
+        },
+        {
+            "id": "1265*4",
+            "hasLabels": false,
+            "originalName": "Fourth metacarpal bone.l",
+            "side": 1
+        },
+        {
+            "id": "1265*4",
+            "hasLabels": false,
+            "originalName": "Fourth metacarpal bone.r",
+            "side": 2
+        },
+        {
+            "id": "1259",
+            "hasLabels": false,
+            "originalName": "Hamate bone.l",
+            "side": 1
+        },
+        {
+            "id": "1259",
+            "hasLabels": false,
+            "originalName": "Hamate bone.r",
+            "side": 2
+        },
+        {
+            "id": "1180",
+            "hasLabels": false,
+            "originalName": "Humerus.l",
+            "side": 1
+        },
+        {
+            "id": "1180",
+            "hasLabels": false,
+            "originalName": "Humerus.r",
+            "side": 2
+        },
+        {
+            "id": "1252",
+            "hasLabels": false,
+            "originalName": "Lunate bone.l",
+            "side": 1
+        },
+        {
+            "id": "1252",
+            "hasLabels": false,
+            "originalName": "Lunate bone.r",
+            "side": 2
+        },
+        {
+            "id": "1278*5",
+            "hasLabels": false,
+            "originalName": "Middle phalanx of fifth finger of hand.l",
+            "side": 1
+        },
+        {
+            "id": "1278*5",
+            "hasLabels": false,
+            "originalName": "Middle phalanx of fifth finger of hand.r",
+            "side": 2
+        },
+        {
+            "id": "1278*4",
+            "hasLabels": false,
+            "originalName": "Middle phalanx of fourth finger of hand.l",
+            "side": 1
+        },
+        {
+            "id": "1278*4",
+            "hasLabels": false,
+            "originalName": "Middle phalanx of fourth finger of hand.r",
+            "side": 2
+        },
+        {
+            "id": "1278*2",
+            "hasLabels": false,
+            "originalName": "Middle phalanx of second finger of hand.l",
+            "side": 1
+        },
+        {
+            "id": "1278*2",
+            "hasLabels": false,
+            "originalName": "Middle phalanx of second finger of hand.r",
+            "side": 2
+        },
+        {
+            "id": "1278*3",
+            "hasLabels": false,
+            "originalName": "Middle phalanx of third finger of hand.l",
+            "side": 1
+        },
+        {
+            "id": "1278*3",
+            "hasLabels": false,
+            "originalName": "Middle phalanx of third finger of hand.r",
+            "side": 2
+        },
+        {
+            "id": "1254",
+            "hasLabels": false,
+            "originalName": "Pisiform bone.l",
+            "side": 1
+        },
+        {
+            "id": "1254",
+            "hasLabels": false,
+            "originalName": "Pisiform bone.r",
+            "side": 2
+        },
+        {
+            "id": "1277*5",
+            "hasLabels": false,
+            "originalName": "Proximal phalanx of fifth finger of hand.l",
+            "side": 1
+        },
+        {
+            "id": "1277*5",
+            "hasLabels": false,
+            "originalName": "Proximal phalanx of fifth finger of hand.r",
+            "side": 2
+        },
+        {
+            "id": "1277*1",
+            "hasLabels": false,
+            "originalName": "Proximal phalanx of first finger of hand.l",
+            "side": 1
+        },
+        {
+            "id": "1277*1",
+            "hasLabels": false,
+            "originalName": "Proximal phalanx of first finger of hand.r",
+            "side": 2
+        },
+        {
+            "id": "1277*4",
+            "hasLabels": false,
+            "originalName": "Proximal phalanx of fourth finger of hand.l",
+            "side": 1
+        },
+        {
+            "id": "1277*4",
+            "hasLabels": false,
+            "originalName": "Proximal phalanx of fourth finger of hand.r",
+            "side": 2
+        },
+        {
+            "id": "1277*2",
+            "hasLabels": false,
+            "originalName": "Proximal phalanx of second finger of hand.l",
+            "side": 1
+        },
+        {
+            "id": "1277*2",
+            "hasLabels": false,
+            "originalName": "Proximal phalanx of second finger of hand.r",
+            "side": 2
+        },
+        {
+            "id": "1277*3",
+            "hasLabels": false,
+            "originalName": "Proximal phalanx of third finger of hand.l",
+            "side": 1
+        },
+        {
+            "id": "1277*3",
+            "hasLabels": false,
+            "originalName": "Proximal phalanx of third finger of hand.r",
+            "side": 2
+        },
+        {
+            "id": "1210",
+            "hasLabels": false,
+            "originalName": "Radius.l",
+            "side": 1
+        },
+        {
+            "id": "1210",
+            "hasLabels": false,
+            "originalName": "Radius.r",
+            "side": 2
+        },
+        {
+            "id": "1250",
+            "hasLabels": false,
+            "originalName": "Scaphoid bone.l",
+            "side": 1
+        },
+        {
+            "id": "1250",
+            "hasLabels": false,
+            "originalName": "Scaphoid bone.r",
+            "side": 2
+        },
+        {
+            "id": "1265*2",
+            "hasLabels": false,
+            "originalName": "Second metacarpal bone.l",
+            "side": 1
+        },
+        {
+            "id": "1265*2",
+            "hasLabels": false,
+            "originalName": "Second metacarpal bone.r",
+            "side": 2
+        },
+        {
+            "id": "1269",
+            "hasLabels": false,
+            "originalName": "Third metacarpal bone.l",
+            "side": 1
+        },
+        {
+            "id": "1269",
+            "hasLabels": false,
+            "originalName": "Third metacarpal bone.r",
+            "side": 2
+        },
+        {
+            "id": "1255",
+            "hasLabels": false,
+            "originalName": "Trapezium bone.l",
+            "side": 1
+        },
+        {
+            "id": "1255",
+            "hasLabels": false,
+            "originalName": "Trapezium bone.r",
+            "side": 2
+        },
+        {
+            "id": "1257",
+            "hasLabels": false,
+            "originalName": "Trapezoid bone.l",
+            "side": 1
+        },
+        {
+            "id": "1257",
+            "hasLabels": false,
+            "originalName": "Trapezoid bone.r",
+            "side": 2
+        },
+        {
+            "id": "1253",
+            "hasLabels": false,
+            "originalName": "Triquetrum bone.l",
+            "side": 1
+        },
+        {
+            "id": "1253",
+            "hasLabels": false,
+            "originalName": "Triquetrum bone.r",
+            "side": 2
+        },
+        {
+            "id": "1230",
+            "hasLabels": false,
+            "originalName": "Ulna.l",
+            "side": 1
+        },
+        {
+            "id": "1230",
+            "hasLabels": false,
+            "originalName": "Ulna.r",
+            "side": 2
+        },
+        {
+            "id": "1168",
+            "hasLabels": false,
+            "originalName": "Clavicle.l",
+            "side": 1
+        },
+        {
+            "id": "1168",
+            "hasLabels": false,
+            "originalName": "Clavicle.r",
+            "side": 2
+        },
+        {
+            "id": "1143",
+            "hasLabels": false,
+            "originalName": "Scapula.l",
+            "side": 1
+        },
+        {
+            "id": "1143",
+            "hasLabels": false,
+            "originalName": "Scapula.r",
+            "side": 2
+        },
+        {
+            "id": "721",
+            "hasLabels": false,
+            "originalName": "Ethmoid bone",
+            "side": 0
+        },
+        {
+            "id": "729",
+            "hasLabels": false,
+            "originalName": "Anterior cells of ethmoid bone.l",
+            "side": 1
+        },
+        {
+            "id": "729",
+            "hasLabels": false,
+            "originalName": "Anterior cells of ethmoid bone.r",
+            "side": 2
+        },
+        {
+            "id": "730",
+            "hasLabels": false,
+            "originalName": "Middle cells of ethmoid bone.l",
+            "side": 1
+        },
+        {
+            "id": "730",
+            "hasLabels": false,
+            "originalName": "Middle cells of ethmoid bone.r",
+            "side": 2
+        },
+        {
+            "id": "731",
+            "hasLabels": false,
+            "originalName": "Posterior cells of ethmoid bone.l",
+            "side": 1
+        },
+        {
+            "id": "731",
+            "hasLabels": false,
+            "originalName": "Posterior cells of ethmoid bone.r",
+            "side": 2
+        },
+        {
+            "id": "520",
+            "hasLabels": false,
+            "originalName": "Frontal bone",
+            "side": 0
+        },
+        {
+            "id": "549",
+            "hasLabels": false,
+            "originalName": "Sinus of frontal bone",
+            "side": 0
+        },
+        {
+            "id": "740",
+            "hasLabels": false,
+            "originalName": "Inferior nasal concha bone.l",
+            "side": 1
+        },
+        {
+            "id": "740",
+            "hasLabels": false,
+            "originalName": "Inferior nasal concha bone.r",
+            "side": 2
+        },
+        {
+            "id": "744",
+            "hasLabels": false,
+            "originalName": "Lacrimal bone.l",
+            "side": 1
+        },
+        {
+            "id": "744",
+            "hasLabels": false,
+            "originalName": "Lacrimal bone.r",
+            "side": 2
+        },
+        {
+            "id": "756",
+            "hasLabels": false,
+            "originalName": "Maxilla.l",
+            "side": 1
+        },
+        {
+            "id": "756",
+            "hasLabels": false,
+            "originalName": "Maxilla.r",
+            "side": 2
+        },
+        {
+            "id": "748",
+            "hasLabels": false,
+            "originalName": "Nasal bone.l",
+            "side": 1
+        },
+        {
+            "id": "748",
+            "hasLabels": false,
+            "originalName": "Nasal bone.r",
+            "side": 2
+        },
+        {
+            "id": "552",
+            "hasLabels": false,
+            "originalName": "Occipital bone",
+            "side": 0
+        },
+        {
+            "id": "798",
+            "hasLabels": false,
+            "originalName": "Palatine bone.l",
+            "side": 1
+        },
+        {
+            "id": "798",
+            "hasLabels": false,
+            "originalName": "Palatine bone.r",
+            "side": 2
+        },
+        {
+            "id": "504",
+            "hasLabels": false,
+            "originalName": "Parietal bone.l",
+            "side": 1
+        },
+        {
+            "id": "504",
+            "hasLabels": false,
+            "originalName": "Parietal bone.r",
+            "side": 2
+        },
+        {
+            "id": "584",
+            "hasLabels": false,
+            "originalName": "Sphenoid bone",
+            "side": 0
+        },
+        {
+            "id": "600",
+            "hasLabels": false,
+            "originalName": "Sinus of sphenoid bone",
+            "side": 0
+        },
+        {
+            "id": "641",
+            "hasLabels": false,
+            "originalName": "Temporal bone.l",
+            "side": 1
+        },
+        {
+            "id": "641",
+            "hasLabels": false,
+            "originalName": "Temporal bone.r",
+            "side": 2
+        },
+        {
+            "id": "751",
+            "hasLabels": false,
+            "originalName": "Vomer",
+            "side": 0
+        },
+        {
+            "id": "818",
+            "hasLabels": false,
+            "originalName": "Zygomatic bone.l",
+            "side": 1
+        },
+        {
+            "id": "818",
+            "hasLabels": false,
+            "originalName": "Zygomatic bone.r",
+            "side": 2
+        },
+        {
+            "id": "876",
+            "hasLabels": false,
+            "originalName": "Hyoid bone",
+            "side": 0
+        },
+        {
+            "id": "835",
+            "hasLabels": false,
+            "originalName": "Mandible",
+            "side": 0
+        },
+        {
+            "id": "983",
+            "hasLabels": false,
+            "originalName": "Arytenoid cartilage.l",
+            "side": 1
+        },
+        {
+            "id": "983",
+            "hasLabels": false,
+            "originalName": "Arytenoid cartilage.r",
+            "side": 2
+        },
+        {
+            "id": "997",
+            "hasLabels": false,
+            "originalName": "Corniculate cartilage.l",
+            "side": 1
+        },
+        {
+            "id": "997",
+            "hasLabels": false,
+            "originalName": "Corniculate cartilage.r",
+            "side": 2
+        },
+        {
+            "id": "978",
+            "hasLabels": false,
+            "originalName": "Cricoid cartilage",
+            "side": 0
+        },
+        {
+            "id": "967",
+            "hasLabels": false,
+            "originalName": "Thyroid cartilage",
+            "side": 0
+        },
+        {
+            "id": "947",
+            "hasLabels": false,
+            "originalName": "Lateral process of nasal septal cartilage.l",
+            "side": 1
+        },
+        {
+            "id": "947",
+            "hasLabels": false,
+            "originalName": "Lateral process of nasal septal cartilage.r",
+            "side": 2
+        },
+        {
+            "id": "940",
+            "hasLabels": false,
+            "originalName": "Major alar cartilage.l",
+            "side": 1
+        },
+        {
+            "id": "940",
+            "hasLabels": false,
+            "originalName": "Major alar cartilage.r",
+            "side": 2
+        },
+        {
+            "id": "946",
+            "hasLabels": false,
+            "originalName": "Nasal septal cartilage",
+            "side": 0
+        },
+        {
+            "id": "907*33",
+            "hasLabels": false,
+            "originalName": "Lower canine.l",
+            "side": 1
+        },
+        {
+            "id": "907*33",
+            "hasLabels": false,
+            "originalName": "Lower canine.r",
+            "side": 2
+        },
+        {
+            "id": "906*32",
+            "hasLabels": false,
+            "originalName": "Lower lateral incisor.l",
+            "side": 1
+        },
+        {
+            "id": "906*32",
+            "hasLabels": false,
+            "originalName": "Lower lateral incisor.r",
+            "side": 2
+        },
+        {
+            "id": "906*31",
+            "hasLabels": false,
+            "originalName": "Lower medial incisor.l",
+            "side": 1
+        },
+        {
+            "id": "906*31",
+            "hasLabels": false,
+            "originalName": "Lower medial incisor.r",
+            "side": 2
+        },
+        {
+            "id": "907*13",
+            "hasLabels": false,
+            "originalName": "Upper canine.l",
+            "side": 1
+        },
+        {
+            "id": "907*13",
+            "hasLabels": false,
+            "originalName": "Upper canine.r",
+            "side": 2
+        },
+        {
+            "id": "906*12",
+            "hasLabels": false,
+            "originalName": "Upper lateral incisor.l",
+            "side": 1
+        },
+        {
+            "id": "906*12",
+            "hasLabels": false,
+            "originalName": "Upper lateral incisor.r",
+            "side": 2
+        },
+        {
+            "id": "906*11",
+            "hasLabels": false,
+            "originalName": "Upper medial incisor.l",
+            "side": 1
+        },
+        {
+            "id": "906*11",
+            "hasLabels": false,
+            "originalName": "Upper medial incisor.r",
+            "side": 2
+        },
+        {
+            "id": "910*36",
+            "hasLabels": false,
+            "originalName": "Lower first molar tooth.l",
+            "side": 1
+        },
+        {
+            "id": "910*36",
+            "hasLabels": false,
+            "originalName": "Lower first molar tooth.r",
+            "side": 2
+        },
+        {
+            "id": "909*34",
+            "hasLabels": false,
+            "originalName": "Lower first premolar.l",
+            "side": 1
+        },
+        {
+            "id": "909*34",
+            "hasLabels": false,
+            "originalName": "Lower first premolar.r",
+            "side": 2
+        },
+        {
+            "id": "910*37",
+            "hasLabels": false,
+            "originalName": "Lower second molar tooth.l",
+            "side": 1
+        },
+        {
+            "id": "910*37",
+            "hasLabels": false,
+            "originalName": "Lower second molar tooth.r",
+            "side": 2
+        },
+        {
+            "id": "909*35",
+            "hasLabels": false,
+            "originalName": "Lower second premolar.l",
+            "side": 1
+        },
+        {
+            "id": "909*35",
+            "hasLabels": false,
+            "originalName": "Lower second premolar.r",
+            "side": 2
+        },
+        {
+            "id": "910*16",
+            "hasLabels": false,
+            "originalName": "Upper first molar tooth.l",
+            "side": 1
+        },
+        {
+            "id": "910*16",
+            "hasLabels": false,
+            "originalName": "Upper first molar tooth.r",
+            "side": 2
+        },
+        {
+            "id": "909*14",
+            "hasLabels": false,
+            "originalName": "Upper first premolar.l",
+            "side": 1
+        },
+        {
+            "id": "909*14",
+            "hasLabels": false,
+            "originalName": "Upper first premolar.r",
+            "side": 2
+        },
+        {
+            "id": "910*17",
+            "hasLabels": false,
+            "originalName": "Upper second molar tooth.l",
+            "side": 1
+        },
+        {
+            "id": "910*17",
+            "hasLabels": false,
+            "originalName": "Upper second molar tooth.r",
+            "side": 2
+        },
+        {
+            "id": "909*15",
+            "hasLabels": false,
+            "originalName": "Upper second premolar.l",
+            "side": 1
+        },
+        {
+            "id": "909*15",
+            "hasLabels": false,
+            "originalName": "Upper second premolar.r",
+            "side": 2
+        },
+        {
+            "id": "1113*8",
+            "hasLabels": false,
+            "originalName": "Eighth rib.l",
+            "side": 1
+        },
+        {
+            "id": "1113*8",
+            "hasLabels": false,
+            "originalName": "Eighth rib.r",
+            "side": 2
+        },
+        {
+            "id": "1114*11",
+            "hasLabels": false,
+            "originalName": "Eleventh rib.l",
+            "side": 1
+        },
+        {
+            "id": "1114*11",
+            "hasLabels": false,
+            "originalName": "Eleventh rib.r",
+            "side": 2
+        },
+        {
+            "id": "1114*12",
+            "hasLabels": false,
+            "originalName": "Twelfth rib.l",
+            "side": 1
+        },
+        {
+            "id": "1114*12",
+            "hasLabels": false,
+            "originalName": "Twelfth rib.r",
+            "side": 2
+        },
+        {
+            "id": "1113*9",
+            "hasLabels": false,
+            "originalName": "Ninth rib.l",
+            "side": 1
+        },
+        {
+            "id": "1113*9",
+            "hasLabels": false,
+            "originalName": "Ninth rib.r",
+            "side": 2
+        },
+        {
+            "id": "1113*10",
+            "hasLabels": false,
+            "originalName": "Tenth rib.l",
+            "side": 1
+        },
+        {
+            "id": "1113*10",
+            "hasLabels": false,
+            "originalName": "Tenth rib.r",
+            "side": 2
+        },
+        {
+            "id": "1106*5",
+            "hasLabels": false,
+            "originalName": "Fifth rib.l",
+            "side": 1
+        },
+        {
+            "id": "1106*5",
+            "hasLabels": false,
+            "originalName": "Fifth rib.r",
+            "side": 2
+        },
+        {
+            "id": "1107",
+            "hasLabels": false,
+            "originalName": "First rib.l",
+            "side": 1
+        },
+        {
+            "id": "1107",
+            "hasLabels": false,
+            "originalName": "First rib.r",
+            "side": 2
+        },
+        {
+            "id": "1106*4",
+            "hasLabels": false,
+            "originalName": "Fourth rib.l",
+            "side": 1
+        },
+        {
+            "id": "1106*4",
+            "hasLabels": false,
+            "originalName": "Fourth rib.r",
+            "side": 2
+        },
+        {
+            "id": "1111",
+            "hasLabels": false,
+            "originalName": "Second rib.l",
+            "side": 1
+        },
+        {
+            "id": "1111",
+            "hasLabels": false,
+            "originalName": "Second rib.r",
+            "side": 2
+        },
+        {
+            "id": "1106*7",
+            "hasLabels": false,
+            "originalName": "Seventh rib.l",
+            "side": 1
+        },
+        {
+            "id": "1106*7",
+            "hasLabels": false,
+            "originalName": "Seventh rib.r",
+            "side": 2
+        },
+        {
+            "id": "1106*6",
+            "hasLabels": false,
+            "originalName": "Sixth rib.l",
+            "side": 1
+        },
+        {
+            "id": "1106*6",
+            "hasLabels": false,
+            "originalName": "Sixth rib.r",
+            "side": 2
+        },
+        {
+            "id": "1106*3",
+            "hasLabels": false,
+            "originalName": "Third rib.l",
+            "side": 1
+        },
+        {
+            "id": "1106*3",
+            "hasLabels": false,
+            "originalName": "Third rib.r",
+            "side": 2
+        },
+        {
+            "id": "1134",
+            "hasLabels": false,
+            "originalName": "Body of sternum",
+            "side": 0
+        },
+        {
+            "id": "1130",
+            "hasLabels": false,
+            "originalName": "Manubrium of sternum",
+            "side": 0
+        },
+        {
+            "id": "1135",
+            "hasLabels": false,
+            "originalName": "Xiphoid process",
+            "side": 0
+        },
+        {
+            "id": "1140*8",
+            "hasLabels": false,
+            "originalName": "Costal cartilage of eighth rib.l",
+            "side": 1
+        },
+        {
+            "id": "1140*8",
+            "hasLabels": false,
+            "originalName": "Costal cartilage of eighth rib.r",
+            "side": 2
+        },
+        {
+            "id": "1140*5",
+            "hasLabels": false,
+            "originalName": "Costal cartilage of fifth rib.l",
+            "side": 1
+        },
+        {
+            "id": "1140*5",
+            "hasLabels": false,
+            "originalName": "Costal cartilage of fifth rib.r",
+            "side": 2
+        },
+        {
+            "id": "1140*1",
+            "hasLabels": false,
+            "originalName": "Costal cartilage of first rib.l",
+            "side": 1
+        },
+        {
+            "id": "1140*1",
+            "hasLabels": false,
+            "originalName": "Costal cartilage of first rib.r",
+            "side": 2
+        },
+        {
+            "id": "1140*4",
+            "hasLabels": false,
+            "originalName": "Costal cartilage of fourth rib.l",
+            "side": 1
+        },
+        {
+            "id": "1140*4",
+            "hasLabels": false,
+            "originalName": "Costal cartilage of fourth rib.r",
+            "side": 2
+        },
+        {
+            "id": "1140*9",
+            "hasLabels": false,
+            "originalName": "Costal cartilage of ninth rib.l",
+            "side": 1
+        },
+        {
+            "id": "1140*9",
+            "hasLabels": false,
+            "originalName": "Costal cartilage of ninth rib.r",
+            "side": 2
+        },
+        {
+            "id": "1140*2",
+            "hasLabels": false,
+            "originalName": "Costal cartilage of second rib.l",
+            "side": 1
+        },
+        {
+            "id": "1140*2",
+            "hasLabels": false,
+            "originalName": "Costal cartilage of second rib.r",
+            "side": 2
+        },
+        {
+            "id": "1140*7",
+            "hasLabels": false,
+            "originalName": "Costal cartilage of seventh rib.l",
+            "side": 1
+        },
+        {
+            "id": "1140*7",
+            "hasLabels": false,
+            "originalName": "Costal cartilage of seventh rib.r",
+            "side": 2
+        },
+        {
+            "id": "1140*6",
+            "hasLabels": false,
+            "originalName": "Costal cartilage of sixth rib.l",
+            "side": 1
+        },
+        {
+            "id": "1140*6",
+            "hasLabels": false,
+            "originalName": "Costal cartilage of sixth rib.r",
+            "side": 2
+        },
+        {
+            "id": "1140*10",
+            "hasLabels": false,
+            "originalName": "Costal cartilage of tenth rib.l",
+            "side": 1
+        },
+        {
+            "id": "1140*10",
+            "hasLabels": false,
+            "originalName": "Costal cartilage of tenth rib.r",
+            "side": 2
+        },
+        {
+            "id": "1140*3",
+            "hasLabels": false,
+            "originalName": "Costal cartilage of third rib.l",
+            "side": 1
+        },
+        {
+            "id": "1140*3",
+            "hasLabels": false,
+            "originalName": "Costal cartilage of third rib.r",
+            "side": 2
+        },
+        {
+            "id": "1038",
+            "hasLabels": false,
+            "originalName": "Atlas (C1)",
+            "side": 0
+        },
+        {
+            "id": "1050",
+            "hasLabels": false,
+            "originalName": "Axis (C2)",
+            "side": 0
+        },
+        {
+            "id": "1032*3",
+            "hasLabels": false,
+            "originalName": "Vertebra C3",
+            "side": 0
+        },
+        {
+            "id": "1032*4",
+            "hasLabels": false,
+            "originalName": "Vertebra C4",
+            "side": 0
+        },
+        {
+            "id": "1032*5",
+            "hasLabels": false,
+            "originalName": "Vertebra C5",
+            "side": 0
+        },
+        {
+            "id": "1055",
+            "hasLabels": false,
+            "originalName": "Vertebra C6",
+            "side": 0
+        },
+        {
+            "id": "1032*7",
+            "hasLabels": false,
+            "originalName": "Vertebra C7",
+            "side": 0
+        },
+        {
+            "id": "1092",
+            "hasLabels": false,
+            "originalName": "Coccyx",
+            "side": 0
+        },
+        {
+            "id": "1068*1",
+            "hasLabels": false,
+            "originalName": "Vertebra L1",
+            "side": 0
+        },
+        {
+            "id": "1068*2",
+            "hasLabels": false,
+            "originalName": "Vertebra L2",
+            "side": 0
+        },
+        {
+            "id": "1068*3",
+            "hasLabels": false,
+            "originalName": "Vertebra L3",
+            "side": 0
+        },
+        {
+            "id": "1068*4",
+            "hasLabels": false,
+            "originalName": "Vertebra L4",
+            "side": 0
+        },
+        {
+            "id": "1068*5",
+            "hasLabels": false,
+            "originalName": "Vertebra L5",
+            "side": 0
+        },
+        {
+            "id": "1071",
+            "hasLabels": false,
+            "originalName": "Sacrum",
+            "side": 0
+        },
+        {
+            "id": "1063*1",
+            "hasLabels": false,
+            "originalName": "Vertebra T1",
+            "side": 0
+        },
+        {
+            "id": "1059*2",
+            "hasLabels": false,
+            "originalName": "Vertebra T2",
+            "side": 0
+        },
+        {
+            "id": "1059*3",
+            "hasLabels": false,
+            "originalName": "Vertebra T3",
+            "side": 0
+        },
+        {
+            "id": "1059*4",
+            "hasLabels": false,
+            "originalName": "Vertebra T4",
+            "side": 0
+        },
+        {
+            "id": "1059*5",
+            "hasLabels": false,
+            "originalName": "Vertebra T5",
+            "side": 0
+        },
+        {
+            "id": "1059*6",
+            "hasLabels": false,
+            "originalName": "Vertebra T6",
+            "side": 0
+        },
+        {
+            "id": "1065*7",
+            "hasLabels": false,
+            "originalName": "Vertebra T7",
+            "side": 0
+        },
+        {
+            "id": "1065*8",
+            "hasLabels": false,
+            "originalName": "Vertebra T8",
+            "side": 0
+        },
+        {
+            "id": "1065*9",
+            "hasLabels": false,
+            "originalName": "Vertebra T9",
+            "side": 0
+        },
+        {
+            "id": "1065*10",
+            "hasLabels": false,
+            "originalName": "Vertebra T10",
+            "side": 0
+        },
+        {
+            "id": "1065*11",
+            "hasLabels": false,
+            "originalName": "Vertebra T11",
+            "side": 0
+        },
+        {
+            "id": "1065*12",
+            "hasLabels": false,
+            "originalName": "Vertebra T12",
+            "side": 0
+        }
+    ],
+    "notes": [],
+    "crossSections": {
+        "xEnabled": false,
+        "yEnabled": false,
+        "zEnabled": false,
+        "xInverted": false,
+        "yInverted": false,
+        "zInverted": false,
+        "sliderValue": 0.0,
+        "tagsEnabled": [
+            {
+                "tag": "Skeleton",
+                "enabled": true
+            },
+            {
+                "tag": "Joints",
+                "enabled": true
+            },
+            {
+                "tag": "Lymph",
+                "enabled": true
+            },
+            {
+                "tag": "Muscles",
+                "enabled": true
+            },
+            {
+                "tag": "Fascia",
+                "enabled": true
+            },
+            {
+                "tag": "Arteries",
+                "enabled": true
+            },
+            {
+                "tag": "Veins",
+                "enabled": true
+            },
+            {
+                "tag": "Nervous",
+                "enabled": true
+            },
+            {
+                "tag": "Visceral",
+                "enabled": true
+            },
+            {
+                "tag": "BodyParts",
+                "enabled": true
+            },
+            {
+                "tag": "References",
+                "enabled": true
+            }
+        ]
+    },
+    "cam": {
+        "pos": {
+            "x": 4.476189613342285,
+            "y": 10.653329849243164,
+            "z": 0.9224356412887573
+        },
+        "rot": {
+            "x": 0.01960211805999279,
+            "y": -0.056681789457798007,
+            "z": 0.0011130876373499632,
+            "w": 0.9981992244720459
+        },
+        "defaultDistance": 7.0,
+        "distance": 10.0
+    }
+}
