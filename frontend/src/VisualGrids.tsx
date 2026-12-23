@@ -1,7 +1,7 @@
 import { useEffect, useRef } from 'react'
 
 /** Lightweight responsive canvas adaptations of the React Bits dot and shape grids. */
-function InteractiveGrid({ mode }: { mode: 'dots' | 'shapes' }) {
+function InteractiveGrid({ mode, interactive = true }: { mode: 'dots' | 'shapes'; interactive?: boolean }) {
  const canvasRef = useRef<HTMLCanvasElement>(null)
  useEffect(() => {
   const canvas = canvasRef.current
@@ -40,7 +40,7 @@ function InteractiveGrid({ mode }: { mode: 'dots' | 'shapes' }) {
    const alphaBase = (mode === 'dots' ? .43 : .20) * intro
    context.lineWidth = 1
    for (let y = stepY / 2; y < height + stepY; y += stepY) for (let x = stepX / 2; x < width + stepX; x += stepX) {
-    const phase = mode === 'shapes' && !reduced ? now * .000035 : 0
+    const phase = mode === 'shapes' && interactive && !reduced ? now * .000035 : 0
     const gx = x + Math.sin(phase + y * .006) * (mode === 'shapes' ? 1.7 : 0)
     const gy = y + Math.cos(phase + x * .006) * (mode === 'shapes' ? 1.7 : 0)
     const dx = gx - pointer.px, dy = gy - pointer.py, distance = Math.hypot(dx, dy)
@@ -70,15 +70,15 @@ function InteractiveGrid({ mode }: { mode: 'dots' | 'shapes' }) {
    draw(now)
    if ((!reduced && elapsedActive(now)) || pointer.power>.012 || shocks.length) frame=requestAnimationFrame(tick)
   }
-  const elapsedActive = (now: number) => !reduced && now-introStart<800
+  const elapsedActive = (now: number) => interactive && !reduced && now-introStart<800
   function wake() { if (!frame) frame=requestAnimationFrame(tick) }
   const observer = new ResizeObserver(resize); observer.observe(parent)
-  window.addEventListener('pointermove',onMove,{passive:true}); window.addEventListener('pointerdown',onDown,{passive:true})
+  if (interactive) { window.addEventListener('pointermove',onMove,{passive:true}); window.addEventListener('pointerdown',onDown,{passive:true}) }
   resize(); wake()
   return () => { cancelAnimationFrame(frame); observer.disconnect(); window.removeEventListener('pointermove',onMove); window.removeEventListener('pointerdown',onDown) }
- }, [mode])
+ }, [mode,interactive])
  return <canvas ref={canvasRef} className={`interactive-grid interactive-grid-${mode}`} aria-hidden="true" />
 }
 
 export function DotGrid() { return <InteractiveGrid mode="dots"/> }
-export function ShapeGrid() { return <InteractiveGrid mode="shapes"/> }
+export function ShapeGrid({ interactive = true }: { interactive?: boolean }) { return <InteractiveGrid mode="shapes" interactive={interactive}/> }

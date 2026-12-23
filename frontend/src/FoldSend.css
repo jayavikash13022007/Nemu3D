@@ -1,0 +1,12 @@
+.fold-send{position:relative;isolation:isolate;display:flex;align-items:center;justify-content:center;box-sizing:border-box;width:100%;max-width:100%;min-height:50px;padding:0 16px;border:0;border-radius:12px;overflow:hidden;background:transparent;color:#fff4ec;font:600 12px 'DM Sans',sans-serif;letter-spacing:-.01em;cursor:pointer;touch-action:manipulation}
+.fold-send:focus-visible{outline:2px solid #3b1f14;outline-offset:3px}.fold-send:disabled{cursor:default}
+.fold-send__surface{position:absolute;z-index:-1;inset:0;border-radius:inherit;background:linear-gradient(105deg,#e84a27,#ff8a5b);box-shadow:0 5px 18px #e84a2722,0 0 0 1px #e84a27 inset;transition:filter 160ms ease}
+.fold-send:not(:disabled):hover .fold-send__surface{filter:saturate(1.12) brightness(1.02)}
+.fold-send__content{position:relative;display:flex;align-items:center;justify-content:center;gap:10px;width:100%;min-width:0;pointer-events:none}
+.fold-send__icon{display:grid;place-items:center;width:22px;height:22px;flex:none;transform-origin:center;perspective:120px}
+.fold-send__icon svg{width:100%;height:100%;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;overflow:visible}
+.fold-send__label{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.fold-send__sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.fold-send[data-state=done] .fold-send__surface{background:linear-gradient(105deg,#387f63,#55a882);box-shadow:0 0 0 1px #74c5a0 inset}
+.fold-send[data-state=error] .fold-send__surface{background:linear-gradient(105deg,#943a35,#c45d53);box-shadow:0 0 0 1px #d47c73 inset}
+@media(prefers-reduced-motion:reduce){.fold-send__surface{transition:none}}
