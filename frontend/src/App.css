@@ -328,3 +328,10 @@ collapse-chevron{transition:transform 180ms ease}.collapse-chevron.is-collapsed{
 .options-grid>button:hover::after,.options-grid>button:focus-visible::after{opacity:1;visibility:visible;transform:translate(-50%,0)}
 @media(max-width:767px){.options-grid{gap:6px;padding-inline:7px}.options-grid>button{flex-basis:36px;width:36px;height:36px;min-height:36px}}
 @media(prefers-reduced-motion:reduce){.options-grid>button,.options-grid>button::after{transition:none}}
+.properties-ribbon .property-row{display:flex;flex-wrap:wrap;align-items:flex-end;gap:8px 12px;min-width:0}
+.properties-ribbon .property-row>b{flex:0 0 100%;margin:0 0 1px}
+.properties-ribbon .property-row>label{min-width:88px;gap:4px;line-height:1.2}
+.properties-ribbon .property-row select,.properties-ribbon .property-row input:not([type=color]){box-sizing:border-box;min-height:26px}
+.properties-ribbon .property-row input[type=color]{box-sizing:border-box;width:30px!important;height:26px!important;min-height:26px;border-radius:5px}
+.properties-ribbon .property-row .format-buttons{align-self:flex-end}
+@media(max-width:767px){.properties-ribbon .property-row{gap:7px 9px}.properties-ribbon .property-row>label{min-width:min(40%,120px);flex:1 1 100px}}

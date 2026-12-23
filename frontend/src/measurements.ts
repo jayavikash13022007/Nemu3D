@@ -1,7 +1,8 @@
 export type Point = { x: number; y: number }
-export type Tool = 'pan' | 'select' | 'distance' | 'angle' | 'rectangle' | 'ellipse' | 'freehand' | 'text'
+export type Tool = 'pan' | 'select' | 'distance' | 'angle' | 'rectangle' | 'ellipse' | 'polyline' | 'freehand' | 'arrow' | 'text' | 'calibration'
+export type AnnotationType = Exclude<Tool, 'pan' | 'select' | 'calibration'>
 export type Annotation = {
-  id: string; type: Exclude<Tool, 'pan' | 'select'>; points: Point[]; text?: string
+  id: string; type: AnnotationType; points: Point[]; text?: string
   color: string; thickness: number; textSize?: number; fontFamily?: string; bold?: boolean; italic?: boolean
   underline?: boolean; textAlign?: 'left'|'center'|'right'; lineOpacity?: number; textOpacity?: number
   labelColor?: string; labelOpacity?: number; labelFontFamily?: string; labelFontSize?: number
@@ -54,6 +55,8 @@ export function measurementResult(a: Annotation, c: Calibration): string {
     const major = Math.max(x,y), minor = Math.min(x,y)
     return `${unitLen(major,c.units)} × ${unitLen(minor,c.units)} · ${unitArea(Math.PI*x*y/4,c.units)}`
   }
+  if (a.type === 'polyline' && p.length > 1) return `${unitLen(p.slice(1).reduce((s,v,i)=>s+dist(p[i],v,c),0),c.units)} path`
+  if (a.type === 'arrow' && p.length >= 2) return unitLen(dist(p[0],p[1],c),c.units)
   if (a.type === 'freehand' && p.length > 1) return `${unitLen(p.slice(1).reduce((s,v,i)=>s+dist(p[i],v,c),0),c.units)} path`
   return a.text || ''
 }
@@ -62,6 +65,7 @@ export function measurementUnits(a: Annotation, c: Calibration): string {
   if (a.type === 'angle') return 'deg'
   if (a.type === 'rectangle' || a.type === 'ellipse') return c.units === 'mm' ? 'mm x mm; mm2' : 'px x px; px2'
   if (a.type === 'text') return ''
+  if (a.type === 'arrow' && a.points.length >= 2) return c.units === 'mm' && dist(a.points[0],a.points[1],c) >= 10 ? 'cm' : c.units
   return c.units === 'mm' && a.type === 'distance' && a.points.length >= 2 && dist(a.points[0],a.points[1],c) >= 10 ? 'cm' : c.units
 }
 
